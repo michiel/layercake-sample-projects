@@ -1,0 +1,580 @@
+{
+  "metadata": {
+    "originalId": 29,
+    "name": "Main plan",
+    "description": null,
+    "tags": [],
+    "yamlContent": "",
+    "dependencies": null,
+    "status": "draft",
+    "version": 76,
+    "createdAt": "2025-12-15T07:24:28.380657Z",
+    "updatedAt": "2025-12-17T03:55:55.000190Z"
+  },
+  "dag": {
+    "version": "76",
+    "nodes": [
+      {
+        "id": "dataset_b8f82a0c2143",
+        "node_type": "DataSet",
+        "position": {
+          "x": 20.0,
+          "y": 560.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Corporate drone hierarchy and comms",
+          "description": null
+        },
+        "config": "{\"dataSetId\":150}",
+        "created_at": "2025-12-15T07:26:15.599442Z",
+        "updated_at": "2025-12-16T23:56:23.723617Z",
+        "dataset_execution": {
+          "data_set_id": 150,
+          "filename": "1765783538.json",
+          "status": "active",
+          "processed_at": "2025-12-15T07:26:00.929080+00:00",
+          "execution_state": "completed",
+          "error_message": null
+        },
+        "graph_execution": null
+      },
+      {
+        "id": "graph_4012b21eec8f",
+        "node_type": "Graph",
+        "position": {
+          "x": 370.0,
+          "y": 560.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "The full dataset",
+          "description": null
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-15T07:27:35.711808Z",
+        "updated_at": "2025-12-16T23:56:23.725704Z",
+        "dataset_execution": null,
+        "graph_execution": {
+          "graph_id": 1000997,
+          "graph_data_id": 1000997,
+          "node_count": 49,
+          "edge_count": 50,
+          "execution_state": "completed",
+          "computed_date": "2025-12-15T07:29:01.894633+00:00",
+          "error_message": null,
+          "annotations": null
+        }
+      },
+      {
+        "id": "projection_da0e5264887c",
+        "node_type": "ProjectionNode",
+        "position": {
+          "x": 720.0,
+          "y": 20.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Projection",
+          "description": null
+        },
+        "config": "{\"projectionId\":3}",
+        "created_at": "2025-12-15T07:27:41.720639Z",
+        "updated_at": "2025-12-16T23:56:23.728133Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "graphartefact_79c5847f2b2f",
+        "node_type": "GraphArtefactNode",
+        "position": {
+          "x": 720.0,
+          "y": 200.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"addNodeCommentsAsNotes\":false,\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":true,\"layerSourceStyles\":[],\"notePosition\":\"left\",\"orientation\":\"TB\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"Mermaid\"}",
+        "created_at": "2025-12-15T07:27:46.717563Z",
+        "updated_at": "2025-12-16T23:56:23.730463Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "transform_4bed3661d640",
+        "node_type": "Transform",
+        "position": {
+          "x": 720.0,
+          "y": 380.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Transform",
+          "description": null
+        },
+        "config": "{\"transforms\":[{\"kind\":\"GenerateHierarchy\",\"params\":{\"enabled\":true}}]}",
+        "created_at": "2025-12-15T07:28:04.219841Z",
+        "updated_at": "2025-12-16T23:56:23.733030Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "graph_394d2c0f060b",
+        "node_type": "Graph",
+        "position": {
+          "x": 1070.0,
+          "y": 380.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "The hierarchy as flow tree",
+          "description": null
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-15T07:28:21.980618Z",
+        "updated_at": "2025-12-16T23:56:23.735285Z",
+        "dataset_execution": null,
+        "graph_execution": {
+          "graph_id": 1000999,
+          "graph_data_id": 1000999,
+          "node_count": 49,
+          "edge_count": 48,
+          "execution_state": "completed",
+          "computed_date": "2025-12-17T05:58:00.020629+00:00",
+          "error_message": null,
+          "annotations": null
+        }
+      },
+      {
+        "id": "treeartefact_4516d3c9e65d",
+        "node_type": "TreeArtefactNode",
+        "position": {
+          "x": 1420.0,
+          "y": 380.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Tree Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":true,\"orientation\":\"TB\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"MermaidMindmap\"}",
+        "created_at": "2025-12-15T07:28:39.132505Z",
+        "updated_at": "2025-12-16T23:56:23.738203Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "graphartefact_e344dcff494a",
+        "node_type": "GraphArtefactNode",
+        "position": {
+          "x": 720.0,
+          "y": 560.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"addNodeCommentsAsNotes\":false,\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":true,\"layerSourceStyles\":[],\"notePosition\":\"left\",\"orientation\":\"LR\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"DOT\"}",
+        "created_at": "2025-12-15T07:30:04.000318Z",
+        "updated_at": "2025-12-16T23:56:23.740885Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "transform_e8900b11e43a",
+        "node_type": "Transform",
+        "position": {
+          "x": 720.0,
+          "y": 740.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Transform",
+          "description": null
+        },
+        "config": "{\"transforms\":[{\"kind\":\"AggregateEdges\",\"params\":{\"enabled\":true}}]}",
+        "created_at": "2025-12-15T07:30:33.390240Z",
+        "updated_at": "2025-12-16T23:56:23.742814Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "graph_73c533038df0",
+        "node_type": "Graph",
+        "position": {
+          "x": 1070.0,
+          "y": 740.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Duplicate edges aggregated",
+          "description": null
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-15T07:30:56.697761Z",
+        "updated_at": "2025-12-16T23:56:23.744926Z",
+        "dataset_execution": null,
+        "graph_execution": {
+          "graph_id": 1001002,
+          "graph_data_id": 1001002,
+          "node_count": 49,
+          "edge_count": 47,
+          "execution_state": "completed",
+          "computed_date": "2025-12-15T07:31:50.959115+00:00",
+          "error_message": null,
+          "annotations": null
+        }
+      },
+      {
+        "id": "graphartefact_d0994e8c8a2a",
+        "node_type": "GraphArtefactNode",
+        "position": {
+          "x": 1420.0,
+          "y": 740.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"addNodeCommentsAsNotes\":false,\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":false,\"layerSourceStyles\":[],\"notePosition\":\"left\",\"orientation\":\"TB\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"Mermaid\"}",
+        "created_at": "2025-12-15T07:31:01.775543Z",
+        "updated_at": "2025-12-16T23:56:23.746829Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "transform_8a25cd688ca0",
+        "node_type": "Transform",
+        "position": {
+          "x": 720.0,
+          "y": 920.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Transform",
+          "description": null
+        },
+        "config": "{\"transforms\":[{\"kind\":\"AggregateLayerNodes\",\"params\":{\"layerConnectionsThreshold\":1}}]}",
+        "created_at": "2025-12-15T07:31:32.254681Z",
+        "updated_at": "2025-12-16T23:56:23.749028Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "graph_a2c10107610d",
+        "node_type": "Graph",
+        "position": {
+          "x": 1070.0,
+          "y": 920.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph",
+          "description": ""
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-15T07:31:36.009258Z",
+        "updated_at": "2025-12-16T23:56:23.751157Z",
+        "dataset_execution": null,
+        "graph_execution": {
+          "graph_id": 1001003,
+          "graph_data_id": 1001003,
+          "node_count": 49,
+          "edge_count": 50,
+          "execution_state": "completed",
+          "computed_date": "2025-12-15T07:32:12.164730+00:00",
+          "error_message": null,
+          "annotations": null
+        }
+      },
+      {
+        "id": "graphartefact_22d4efd2475b",
+        "node_type": "GraphArtefactNode",
+        "position": {
+          "x": 1420.0,
+          "y": 920.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"addNodeCommentsAsNotes\":false,\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":true,\"layerSourceStyles\":[],\"notePosition\":\"left\",\"orientation\":\"LR\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"Mermaid\"}",
+        "created_at": "2025-12-15T07:31:40.263412Z",
+        "updated_at": "2025-12-16T23:56:23.752992Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "transform_baca018d97a1",
+        "node_type": "Transform",
+        "position": {
+          "x": 720.0,
+          "y": 1100.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Transform",
+          "description": null
+        },
+        "config": "{\"transforms\":[{\"kind\":\"DropUnconnectedNodes\",\"params\":{\"enabled\":true,\"excludePartitionNodes\":false}}]}",
+        "created_at": "2025-12-15T07:33:42.548737Z",
+        "updated_at": "2025-12-16T23:56:23.755097Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "graph_12339931a702",
+        "node_type": "Graph",
+        "position": {
+          "x": 1070.0,
+          "y": 1100.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Unconnected nodes dropped (incl partition nodes)",
+          "description": null
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-15T07:33:54.731672Z",
+        "updated_at": "2025-12-16T23:56:23.758015Z",
+        "dataset_execution": null,
+        "graph_execution": {
+          "graph_id": 1001005,
+          "graph_data_id": 1001005,
+          "node_count": 36,
+          "edge_count": 50,
+          "execution_state": "completed",
+          "computed_date": "2025-12-15T07:34:05.838025+00:00",
+          "error_message": null,
+          "annotations": null
+        }
+      },
+      {
+        "id": "projection_f32ca17911bc",
+        "node_type": "ProjectionNode",
+        "position": {
+          "x": 1420.0,
+          "y": 1100.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Projection",
+          "description": null
+        },
+        "config": "{\"projectionId\":6}",
+        "created_at": "2025-12-15T07:33:58.738860Z",
+        "updated_at": "2025-12-16T23:56:23.760288Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge_c781349b882d",
+        "source": "dataset_b8f82a0c2143",
+        "target": "graph_4012b21eec8f",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-15T07:27:35.726174Z",
+        "updated_at": "2025-12-15T07:27:35.726174Z"
+      },
+      {
+        "id": "edge_da9479acbaa3",
+        "source": "graph_4012b21eec8f",
+        "target": "projection_da0e5264887c",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:27:41.744198Z",
+        "updated_at": "2025-12-15T07:27:41.744198Z"
+      },
+      {
+        "id": "edge_65227850106f",
+        "source": "graph_4012b21eec8f",
+        "target": "graphartefact_79c5847f2b2f",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:27:46.735644Z",
+        "updated_at": "2025-12-15T07:27:46.735644Z"
+      },
+      {
+        "id": "edge_6a7c85de0423",
+        "source": "graph_4012b21eec8f",
+        "target": "transform_4bed3661d640",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:28:04.231415Z",
+        "updated_at": "2025-12-15T07:28:04.231415Z"
+      },
+      {
+        "id": "edge_d5e285c2b439",
+        "source": "transform_4bed3661d640",
+        "target": "graph_394d2c0f060b",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-15T07:28:22.000592Z",
+        "updated_at": "2025-12-15T07:28:22.000592Z"
+      },
+      {
+        "id": "edge_105a1c11fcf5",
+        "source": "graph_394d2c0f060b",
+        "target": "treeartefact_4516d3c9e65d",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:28:39.153033Z",
+        "updated_at": "2025-12-15T07:28:39.153033Z"
+      },
+      {
+        "id": "edge_f5712c1b08eb",
+        "source": "graph_4012b21eec8f",
+        "target": "graphartefact_e344dcff494a",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:30:04.021412Z",
+        "updated_at": "2025-12-15T07:30:04.021412Z"
+      },
+      {
+        "id": "edge_65d720284d3a",
+        "source": "graph_4012b21eec8f",
+        "target": "transform_e8900b11e43a",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:30:33.403828Z",
+        "updated_at": "2025-12-15T07:30:33.403828Z"
+      },
+      {
+        "id": "edge_55a65b090149",
+        "source": "transform_e8900b11e43a",
+        "target": "graph_73c533038df0",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-15T07:30:56.715779Z",
+        "updated_at": "2025-12-15T07:30:56.715779Z"
+      },
+      {
+        "id": "edge_11ede0524473",
+        "source": "graph_73c533038df0",
+        "target": "graphartefact_d0994e8c8a2a",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:31:01.794683Z",
+        "updated_at": "2025-12-15T07:31:01.794683Z"
+      },
+      {
+        "id": "edge_f64cf25c0a59",
+        "source": "graph_4012b21eec8f",
+        "target": "transform_8a25cd688ca0",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:31:32.265813Z",
+        "updated_at": "2025-12-15T07:31:32.265813Z"
+      },
+      {
+        "id": "edge_66d4e8769839",
+        "source": "transform_8a25cd688ca0",
+        "target": "graph_a2c10107610d",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-15T07:31:36.028380Z",
+        "updated_at": "2025-12-15T07:31:36.028380Z"
+      },
+      {
+        "id": "edge_fb8f0795b893",
+        "source": "graph_a2c10107610d",
+        "target": "graphartefact_22d4efd2475b",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:31:40.273728Z",
+        "updated_at": "2025-12-15T07:31:40.273728Z"
+      },
+      {
+        "id": "edge_f6cd7a001b6a",
+        "source": "graph_4012b21eec8f",
+        "target": "transform_baca018d97a1",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:33:42.562185Z",
+        "updated_at": "2025-12-15T07:33:42.562185Z"
+      },
+      {
+        "id": "edge_6c1e5ff7709f",
+        "source": "transform_baca018d97a1",
+        "target": "graph_12339931a702",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-15T07:33:54.751273Z",
+        "updated_at": "2025-12-15T07:33:54.751273Z"
+      },
+      {
+        "id": "edge_65a6008c89e7",
+        "source": "graph_12339931a702",
+        "target": "projection_f32ca17911bc",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-15T07:33:58.755312Z",
+        "updated_at": "2025-12-15T07:33:58.755312Z"
+      }
+    ],
+    "metadata": {
+      "version": "76",
+      "name": "Main plan",
+      "description": null,
+      "created": "2025-12-15T07:24:28.380657+00:00",
+      "last_modified": "2025-12-17T03:55:55.000190+00:00",
+      "author": null
+    }
+  }
+}
