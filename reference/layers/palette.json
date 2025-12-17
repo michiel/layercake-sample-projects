@@ -1,0 +1,79 @@
+{
+  "layers": [
+    {
+      "originalId": 13,
+      "layerId": "mgmt",
+      "name": "Management",
+      "backgroundColor": "#8194a0",
+      "textColor": "#ffffff",
+      "borderColor": "#dddddd",
+      "alias": null,
+      "sourceDatasetId": 6,
+      "enabled": true,
+      "createdAt": "2025-11-18T02:37:26.535230722Z",
+      "updatedAt": "2025-11-18T02:37:26.562762341Z"
+    },
+    {
+      "originalId": 14,
+      "layerId": "global",
+      "name": "Global Ring",
+      "backgroundColor": "#426070",
+      "textColor": "#ffffff",
+      "borderColor": "#dddddd",
+      "alias": null,
+      "sourceDatasetId": 6,
+      "enabled": true,
+      "createdAt": "2025-11-18T02:37:26.542871553Z",
+      "updatedAt": "2025-11-18T02:37:26.562762341Z"
+    },
+    {
+      "originalId": 15,
+      "layerId": "drone",
+      "name": "Drone",
+      "backgroundColor": "#002a41",
+      "textColor": "#ffffff",
+      "borderColor": "#dddddd",
+      "alias": null,
+      "sourceDatasetId": 6,
+      "enabled": true,
+      "createdAt": "2025-11-18T02:37:26.551608199Z",
+      "updatedAt": "2025-11-18T02:37:26.562762341Z"
+    },
+    {
+      "originalId": 16,
+      "layerId": "drone2",
+      "name": "Drone 2",
+      "backgroundColor": "#224558",
+      "textColor": "#ffffff",
+      "borderColor": "#dddddd",
+      "alias": null,
+      "sourceDatasetId": 6,
+      "enabled": true,
+      "createdAt": "2025-11-18T02:37:26.558224266Z",
+      "updatedAt": "2025-11-18T02:37:26.562762341Z"
+    },
+    {
+      "originalId": 165,
+      "layerId": "connection",
+      "name": "connection",
+      "backgroundColor": "#f7f7f8",
+      "textColor": "#0f172a",
+      "borderColor": "#1f2933",
+      "alias": null,
+      "sourceDatasetId": null,
+      "enabled": true,
+      "createdAt": "2025-12-17T06:08:47.845735861Z",
+      "updatedAt": "2025-12-17T06:08:47.845735861Z"
+    }
+  ],
+  "aliases": [
+    {
+      "aliasLayerId": "connection",
+      "targetLayerOriginalId": 15
+    },
+    {
+      "aliasLayerId": "hierarchy",
+      "targetLayerOriginalId": 14
+    }
+  ]
+}

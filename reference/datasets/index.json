@@ -1,0 +1,34 @@
+{
+  "datasets": [
+    {
+      "originalId": 4,
+      "name": "Ref Nodes",
+      "description": "Ref Nodes sample dataset",
+      "filename": "ref_nodes_4.json",
+      "fileFormat": "json",
+      "nodeCount": 49,
+      "edgeCount": 0,
+      "layerCount": 0
+    },
+    {
+      "originalId": 5,
+      "name": "Ref Edges",
+      "description": "Ref Edges sample dataset",
+      "filename": "ref_edges_5.json",
+      "fileFormat": "json",
+      "nodeCount": 0,
+      "edgeCount": 50,
+      "layerCount": 0
+    },
+    {
+      "originalId": 6,
+      "name": "Ref Layers",
+      "description": "Ref Layers sample dataset",
+      "filename": "ref_layers_6.json",
+      "fileFormat": "json",
+      "nodeCount": 0,
+      "edgeCount": 0,
+      "layerCount": 4
+    }
+  ]
+}
