@@ -1,0 +1,535 @@
+{
+  "metadata": {
+    "originalId": 30,
+    "name": "Main plan",
+    "description": null,
+    "tags": [],
+    "yamlContent": "",
+    "dependencies": null,
+    "status": "draft",
+    "version": 1,
+    "createdAt": "2025-12-17T08:22:13.295395Z",
+    "updatedAt": "2025-12-17T08:22:13.295395Z"
+  },
+  "dag": {
+    "version": "1",
+    "nodes": [
+      {
+        "id": "node_3eb971d8c08e41cfbb779bd17f56f10c",
+        "node_type": "Graph",
+        "position": {
+          "x": 1070.0,
+          "y": 920.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph",
+          "description": ""
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_41d5e1405530487cad5811e522f2af62",
+        "node_type": "GraphArtefactNode",
+        "position": {
+          "x": 720.0,
+          "y": 200.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"addNodeCommentsAsNotes\":false,\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":true,\"layerSourceStyles\":[],\"notePosition\":\"left\",\"orientation\":\"TB\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"Mermaid\"}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_4caf8005ffc8495fb9c22f3f48e8e02a",
+        "node_type": "Transform",
+        "position": {
+          "x": 720.0,
+          "y": 740.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Transform",
+          "description": null
+        },
+        "config": "{\"transforms\":[{\"kind\":\"AggregateEdges\",\"params\":{\"enabled\":true}}]}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_4e3ab71f59fb4c37a496ec625c1eb038",
+        "node_type": "Graph",
+        "position": {
+          "x": 1070.0,
+          "y": 380.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "The hierarchy as flow tree",
+          "description": null
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_5f536c1beeb8408ab51b0c1704299be2",
+        "node_type": "GraphArtefactNode",
+        "position": {
+          "x": 1420.0,
+          "y": 920.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"addNodeCommentsAsNotes\":false,\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":true,\"layerSourceStyles\":[],\"notePosition\":\"left\",\"orientation\":\"LR\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"Mermaid\"}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_698ccacf7d8a426b9b136bd148368b1b",
+        "node_type": "DataSet",
+        "position": {
+          "x": 20.0,
+          "y": 560.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Corporate drone hierarchy and comms",
+          "description": null
+        },
+        "config": "{\"dataSetId\":153}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": {
+          "data_set_id": 153,
+          "filename": "corporate_drone_hierarchy_and_comms_150.json",
+          "status": "active",
+          "processed_at": "2025-12-17T08:22:13.275239+00:00",
+          "execution_state": "completed",
+          "error_message": null
+        },
+        "graph_execution": null
+      },
+      {
+        "id": "node_700f312b6a6745f89e9902d5f1fcbcd9",
+        "node_type": "Transform",
+        "position": {
+          "x": 720.0,
+          "y": 1100.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Transform",
+          "description": null
+        },
+        "config": "{\"transforms\":[{\"kind\":\"DropUnconnectedNodes\",\"params\":{\"enabled\":true,\"excludePartitionNodes\":false}}]}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_7dc6be3fac90435cab27483741c50f61",
+        "node_type": "GraphArtefactNode",
+        "position": {
+          "x": 1420.0,
+          "y": 740.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"addNodeCommentsAsNotes\":false,\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":false,\"layerSourceStyles\":[],\"notePosition\":\"left\",\"orientation\":\"TB\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"Mermaid\"}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_8ba59eecb8e04f29afbf9456f361a84e",
+        "node_type": "ProjectionNode",
+        "position": {
+          "x": 1420.0,
+          "y": 1100.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Projection",
+          "description": null
+        },
+        "config": "{\"projectionId\":6}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_9887b3953d154d19ba2c3dbebcde7502",
+        "node_type": "Transform",
+        "position": {
+          "x": 720.0,
+          "y": 380.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Transform",
+          "description": null
+        },
+        "config": "{\"transforms\":[{\"kind\":\"GenerateHierarchy\",\"params\":{\"enabled\":true}}]}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_b6bbb0a5f1d44f7ba08b6048936b5b6d",
+        "node_type": "ProjectionNode",
+        "position": {
+          "x": 720.0,
+          "y": 20.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Projection",
+          "description": null
+        },
+        "config": "{\"projectionId\":3}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_d862adfd4fa445e99a9dce65d8a77ac6",
+        "node_type": "Graph",
+        "position": {
+          "x": 370.0,
+          "y": 560.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "The full dataset",
+          "description": null
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_de2d4a187c264b298896bb951d3b60d1",
+        "node_type": "GraphArtefactNode",
+        "position": {
+          "x": 720.0,
+          "y": 560.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Graph Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"addNodeCommentsAsNotes\":false,\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":true,\"layerSourceStyles\":[],\"notePosition\":\"left\",\"orientation\":\"LR\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"DOT\"}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_e1e724f8df954d05839dfbad1d98cc74",
+        "node_type": "Graph",
+        "position": {
+          "x": 1070.0,
+          "y": 1100.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Unconnected nodes dropped (incl partition nodes)",
+          "description": null
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_eebca90471904ec6b71711a369b9d6ec",
+        "node_type": "Transform",
+        "position": {
+          "x": 720.0,
+          "y": 920.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Transform",
+          "description": null
+        },
+        "config": "{\"transforms\":[{\"kind\":\"AggregateLayerNodes\",\"params\":{\"layerConnectionsThreshold\":1}}]}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_f87d29778f1744eda8e202de42a1fd05",
+        "node_type": "Graph",
+        "position": {
+          "x": 1070.0,
+          "y": 740.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Duplicate edges aggregated",
+          "description": null
+        },
+        "config": "{\"metadata\":{}}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      },
+      {
+        "id": "node_ff5ac2ca96514636b113444f7e67033d",
+        "node_type": "TreeArtefactNode",
+        "position": {
+          "x": 1420.0,
+          "y": 380.0
+        },
+        "source_position": "right",
+        "target_position": "left",
+        "metadata": {
+          "label": "Tree Artefact",
+          "description": null
+        },
+        "config": "{\"graphConfig\":{},\"outputPath\":\"\",\"renderConfig\":{\"applyLayers\":true,\"builtInStyles\":\"light\",\"containNodes\":true,\"orientation\":\"TB\",\"targetOptions\":{\"graphviz\":{\"commentStyle\":\"label\",\"layout\":\"dot\",\"nodesep\":0.3,\"overlap\":false,\"ranksep\":1.3,\"splines\":true},\"mermaid\":{\"display\":\"full\",\"look\":\"default\"}},\"useEdgeWeight\":true,\"useNodeWeight\":true},\"renderTarget\":\"MermaidMindmap\"}",
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z",
+        "dataset_execution": null,
+        "graph_execution": null
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge_27005417f50e473c89614a618e4c8cdf",
+        "source": "node_698ccacf7d8a426b9b136bd148368b1b",
+        "target": "node_d862adfd4fa445e99a9dce65d8a77ac6",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_2e999dec6f4541519746781d576cd46f",
+        "source": "node_e1e724f8df954d05839dfbad1d98cc74",
+        "target": "node_8ba59eecb8e04f29afbf9456f361a84e",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_4968831700d64812bb214b43f6e5be66",
+        "source": "node_d862adfd4fa445e99a9dce65d8a77ac6",
+        "target": "node_de2d4a187c264b298896bb951d3b60d1",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_601aa1c81cb04dcfae4a2de923c60971",
+        "source": "node_d862adfd4fa445e99a9dce65d8a77ac6",
+        "target": "node_4caf8005ffc8495fb9c22f3f48e8e02a",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_8eedceb8429c44a4b41260960408d4c9",
+        "source": "node_4caf8005ffc8495fb9c22f3f48e8e02a",
+        "target": "node_f87d29778f1744eda8e202de42a1fd05",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_9784b804026249b9849044f4644181dc",
+        "source": "node_4e3ab71f59fb4c37a496ec625c1eb038",
+        "target": "node_ff5ac2ca96514636b113444f7e67033d",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_aa156bd7ce2a4607983d4bf73a41948c",
+        "source": "node_d862adfd4fa445e99a9dce65d8a77ac6",
+        "target": "node_700f312b6a6745f89e9902d5f1fcbcd9",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_b2aa66c371f64932880a6b679ac4b668",
+        "source": "node_9887b3953d154d19ba2c3dbebcde7502",
+        "target": "node_4e3ab71f59fb4c37a496ec625c1eb038",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_b6848a55a27842668e96451d3049a235",
+        "source": "node_3eb971d8c08e41cfbb779bd17f56f10c",
+        "target": "node_5f536c1beeb8408ab51b0c1704299be2",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_b88417190b104bc889cc8e3961313583",
+        "source": "node_700f312b6a6745f89e9902d5f1fcbcd9",
+        "target": "node_e1e724f8df954d05839dfbad1d98cc74",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_bba0b31c43874f34926877375a255694",
+        "source": "node_d862adfd4fa445e99a9dce65d8a77ac6",
+        "target": "node_9887b3953d154d19ba2c3dbebcde7502",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_c299fd4ef297492c9cd61a22503aec9a",
+        "source": "node_d862adfd4fa445e99a9dce65d8a77ac6",
+        "target": "node_41d5e1405530487cad5811e522f2af62",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_d0b9de8b5e6d40d9bd159ed1ab4298cf",
+        "source": "node_f87d29778f1744eda8e202de42a1fd05",
+        "target": "node_7dc6be3fac90435cab27483741c50f61",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_d159073723bc4e29970e19e0e494c793",
+        "source": "node_d862adfd4fa445e99a9dce65d8a77ac6",
+        "target": "node_eebca90471904ec6b71711a369b9d6ec",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_ed4690fa0fa6465db1038c0457e57c57",
+        "source": "node_d862adfd4fa445e99a9dce65d8a77ac6",
+        "target": "node_b6bbb0a5f1d44f7ba08b6048936b5b6d",
+        "metadata": {
+          "label": "Graph Ref",
+          "data_type": "GraphReference"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      },
+      {
+        "id": "edge_ef39becae67f40239c8acb8ddb73caf1",
+        "source": "node_eebca90471904ec6b71711a369b9d6ec",
+        "target": "node_3eb971d8c08e41cfbb779bd17f56f10c",
+        "metadata": {
+          "label": "Data",
+          "data_type": "GraphData"
+        },
+        "created_at": "2025-12-17T08:22:13.297022Z",
+        "updated_at": "2025-12-17T08:22:13.297022Z"
+      }
+    ],
+    "metadata": {
+      "version": "1",
+      "name": "Main plan",
+      "description": null,
+      "created": "2025-12-17T08:22:13.295395+00:00",
+      "last_modified": "2025-12-17T08:22:13.295395+00:00",
+      "author": null
+    }
+  }
+}
